@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-"hello sorni" 
-=======
-"hello jeevs" 
->>>>>>> B
+kaveri
